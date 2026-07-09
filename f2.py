@@ -1,1 +1,2 @@
 print("shree")
+print("shreeshree")
